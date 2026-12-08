@@ -1,6 +1,6 @@
 cask "mplanbar" do
-  version "1.0.0"
-  sha256 "3c365d1cdd963c38649eaf34b576e352257db46fd5b6e2798281ef25cdf69564"
+  version "1.0.1"
+  sha256 "818c13ecfbaf8ae14e5856395796a87e95c20ef0f8fa472a1642b8f15d7c7046"
 
   url "https://github.com/NCLSFU/homebrew-tap/releases/download/v#{version}/MPlanBar-#{version}.zip"
   name "MPlanBar"
@@ -18,10 +18,10 @@ cask "mplanbar" do
         must_succeed: false
   end
 
-  uninstall quit: "com.cwb.mplanbar"
+  uninstall quit: "com.mplanbar.app"
 
   zap trash: [
-    "~/Library/Preferences/com.cwb.mplanbar.plist",
-    "~/Library/Saved Application State/com.cwb.mplanbar.savedState",
+    "~/Library/Preferences/com.mplanbar.app.plist",
+    "~/Library/Saved Application State/com.mplanbar.app.savedState",
   ]
 end
