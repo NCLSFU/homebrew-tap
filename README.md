@@ -8,6 +8,12 @@ MPlanBar 的 Homebrew tap —— 在 macOS 菜单栏显示 MiniMax M Plan 套餐
 brew install --cask NCLSFU/tap/mplanbar
 ```
 
+如果 brew 提示 `Refusing to load cask ... from untrusted tap`（Homebrew 7 的 tap 信任机制），先信任这一个 cask 再安装：
+
+```bash
+brew trust --cask nclsfu/tap/mplanbar
+```
+
 不想用 Homebrew 也可以走脚本安装：
 
 ```bash
