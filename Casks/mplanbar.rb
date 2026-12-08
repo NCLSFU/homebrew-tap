@@ -12,9 +12,10 @@ cask "mplanbar" do
   app "MPlanBar.app"
 
   # 应用为 ad-hoc 签名、未做 Apple 公证，移除隔离标记以免 Gatekeeper 拦截
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/MPlanBar.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/MPlanBar.app"],
+        must_succeed: false
   end
 
   uninstall quit: "com.cwb.mplanbar"
