@@ -1,6 +1,6 @@
 cask "mplanbar" do
-  version "1.0.6"
-  sha256 "57733e039c421f447a244789e857dbd9f66a334ecef0c335c309f681eb016742"
+  version "2.0.0"
+  sha256 "c3ac345555d3139b2328649c1d3befd3dcde0c65e829a0c5f35ee5e5255138c9"
 
   url "https://github.com/NCLSFU/homebrew-tap/releases/download/v#{version}/MPlanBar-#{version}.zip"
   name "MPlanBar"
